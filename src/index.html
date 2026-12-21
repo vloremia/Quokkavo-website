@@ -1,0 +1,93 @@
+<section class="shell hero" aria-labelledby="headline">
+  <div class="intro">
+    <h1 id="headline">Learn a language <br><span>four words</span> <br>at a time.</h1>
+    <p>Practice French, Spanish, German or Japanese in short lessons you can take anywhere. Free, offline and ad-free.</p>
+    <a class="primary" href="#lesson"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" stroke="none" d="M4 3.5Q4 1 6.4 2.3L17 8.6Q19 10 17 11.4L6.4 17.7Q4 19 4 16.5Z"/></svg>Try a lesson</a>
+    {{availability}}
+  </div>
+  <div class="art" aria-hidden="true">
+    <div class="arc"></div>
+    <svg class="orbit" viewBox="0 0 600 560">
+      <path d="M20 336C-37 195 116 51 277 110S568 303 570 179C571 132 490 163 548 235S621 404 486 468"/>
+    </svg>
+    <svg class="star one"><use href="#spark"/></svg>
+    <svg class="star two"><use href="#spark"/></svg>
+    <svg class="star three"><use href="#spark"/></svg>
+    <div class="device">
+      <img src="assets/home-600.webp" srcset="assets/home-300.webp 300w, assets/home-600.webp 600w" sizes="(max-width:600px) 42vw, 265px" width="1290" height="2796" alt="" fetchpriority="high">
+    </div>
+    <div class="bonjour" lang="fr"><i class="flag fr"></i>Bonjour !</div>
+    <img class="mascot" src="assets/mascot-780.webp" srcset="assets/mascot-390.webp 390w, assets/mascot-780.webp 780w" sizes="(max-width:700px) 52vw, 320px" width="780" height="780" fetchpriority="high" alt="">
+  </div>
+</section>
+
+<section id="languages" class="language">
+  <div class="shell">
+    <h2>Four ways to say <em>hello</em></h2>
+    <div class="switcher" role="group" aria-label="Choose a language">
+      <button data-lang="fr" aria-pressed="true"><i class="flag fr"></i>French</button>
+      <button data-lang="es" aria-pressed="false"><i class="flag es"></i>Spanish</button>
+      <button data-lang="de" aria-pressed="false"><i class="flag de"></i>German</button>
+      <button data-lang="ja" aria-pressed="false"><i class="flag ja"></i>Japanese</button>
+    </div>
+    <p class="translation" aria-live="polite" aria-atomic="true"><strong lang="fr">Bonjour</strong> <svg aria-hidden="true"><use href="#arrow"/></svg> Hello</p>
+    <p>Each language has 12 words and phrases across three topics.</p>
+    <ul class="topics">
+      <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10a8 8 0 0 1-8 8H8l-5 3 1.5-6A8.5 8.5 0 1 1 20 10Z"/><path d="M9 9v.3m5-.3v.3m-5 3q2.5 2.8 5 0"/></svg>Greetings</li>
+      <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Zm13 1h2a3 3 0 0 1 0 6h-2M7 2q-1 2 0 4m4-4q-1 2 0 4m4-4q-1 2 0 4"/></svg>At the café</li>
+      <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12-8-7-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Getting around</li>
+    </ul>
+  </div>
+</section>
+
+<section id="lesson" class="shell practice" aria-label="Try a French lesson">
+  <div class="quiz">
+    <div class="quiz-bar"><span><i class="flag fr"></i> French · Greetings</span><span id="step">1 / 4</span></div>
+    <div class="meter" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+    <h2 tabindex="-1" id="question">What does <em lang="fr">merci</em> mean?</h2>
+    <div id="choices"></div>
+    <div class="quiz-end">
+      <p role="status" id="feedback"></p>
+      <button class="primary" id="next" hidden>Next</button>
+    </div>
+    <noscript>Enable JavaScript to play this lesson.</noscript>
+  </div>
+  <small>This practice round stays on this page. Your app progress won’t change.</small>
+</section>
+
+<section id="how" class="steps">
+  <div class="shell">
+    <h2>How it works</h2>
+    <div class="sequence">
+      <figure>
+        <div class="device"><img src="assets/vocabulary-600.webp" srcset="assets/vocabulary-300.webp 300w, assets/vocabulary-600.webp 600w" sizes="240px" width="1290" height="2796" alt="French Greetings word list with four English translations" loading="lazy"></div>
+        <figcaption><h3>Preview four words</h3><p>Open Word list to see the topic and translations before you begin.</p></figcaption>
+      </figure>
+      <figure>
+        <div class="device"><img src="assets/feedback-600.webp" srcset="assets/feedback-300.webp 300w, assets/feedback-600.webp 600w" sizes="240px" width="1290" height="2796" alt="Correct answer for Merci earns 5 XP" loading="lazy"></div>
+        <figcaption><h3>Match the meanings</h3><p>Pick an English answer and see the translation right away.</p></figcaption>
+      </figure>
+      <figure>
+        <div class="device"><img src="assets/results-600.webp" srcset="assets/results-300.webp 300w, assets/results-600.webp 600w" sizes="240px" width="1290" height="2796" alt="A perfect lesson earns 25 XP, including a 5 XP bonus" loading="lazy"></div>
+        <figcaption><h3>Build a daily streak</h3><p>Review missed words, then come back tomorrow to keep your streak going.</p></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="faq shell">
+  <h2>Common questions</h2>
+  <details><summary>Can I practice offline?</summary><p>Yes. Once you’ve installed Quokkavo, every lesson works without Wi-Fi or mobile data.</p></details>
+  <details><summary>Is Quokkavo free?</summary><p>Yes. All 12 lessons are free, with no ads or purchases.</p></details>
+  <details><summary>Do I need an account?</summary><p>No. Choose a language and start your first lesson without signing in.</p></details>
+  <details><summary>Where is my progress saved?</summary><p>Your language, XP, streak and lesson counts stay on your device. Clearing app data or deleting the app can erase progress. See the <a href="privacy.html">privacy policy</a> for details about backups.</p></details>
+</section>
+
+<section class="shell closing">
+  <div>
+    <h2>Ready for your next four words?</h2>
+    <a class="primary" href="#lesson">Try a lesson <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    {{availability}}
+  </div>
+  <img src="assets/mascot-390.webp" alt="" width="390" height="390" loading="lazy">
+</section>
