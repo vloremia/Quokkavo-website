@@ -9,7 +9,7 @@ const pages = {
   ],
   support: [
     'Quokkavo Support',
-    'Get help with lessons, languages, XP, streaks and progress in Quokkavo. Contact Tudlo Innovation Solutions Inc.',
+    'Get help with lessons, languages, XP, streaks and progress in Quokkavo. Contact El Progreso De Cebuano Pty Ltd.',
   ],
   privacy: [
     'Quokkavo Privacy Policy',
