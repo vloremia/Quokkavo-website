@@ -25,7 +25,7 @@ For example, replace the illustrative domain before building.
 SITE_URL=https://example.org/ npm run build
 ```
 
-The homepage shows a coming-soon message for each unavailable platform. Once a listing is publicly accessible, set its build variable to the verified listing URL and rebuild.
+The homepage links to both public listings by default. Set a build variable to override a listing URL, or set it to an empty string to show a coming-soon message for that platform.
 
 | Variable | Accepted listing |
 | --- | --- |

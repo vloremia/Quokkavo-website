@@ -17,9 +17,10 @@ const pages = {
   ],
 };
 
-function httpsUrl(key) {
-  if (!process.env[key]) return null;
-  const url = new URL(process.env[key]);
+function httpsUrl(key, fallback) {
+  const value = process.env[key] ?? fallback;
+  if (!value) return null;
+  const url = new URL(value);
   if (url.protocol !== 'https:' || url.username || url.password || url.port) {
     throw new Error(key + ' must be a public HTTPS URL');
   }
@@ -30,8 +31,8 @@ const site = httpsUrl('SITE_URL');
 if (site && (site.search || site.hash || !site.pathname.endsWith('/'))) {
   throw new Error('SITE_URL must be a directory URL ending in /');
 }
-const apple = httpsUrl('APP_STORE_URL');
-const google = httpsUrl('GOOGLE_PLAY_URL');
+const apple = httpsUrl('APP_STORE_URL', 'https://apps.apple.com/app/quokkavo/id6850140590');
+const google = httpsUrl('GOOGLE_PLAY_URL', 'https://play.google.com/store/apps/details?id=com.cebuano.quokkavo');
 if (apple && (apple.hostname !== 'apps.apple.com' || !/\/id6850140590\/?$/.test(apple.pathname))) {
   throw new Error('Use the public App Store URL for Quokkavo');
 }
