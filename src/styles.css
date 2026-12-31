@@ -298,12 +298,17 @@ nav a:hover,
   gap: 12px;
   margin-top: 26px;
 }
+.badges a {
+  overflow: hidden;
+}
 .badges img {
   height: 44px;
   width: auto;
+  max-width: none;
 }
+/* The Google Play artwork includes transparent padding on all sides. */
 .badges img[src$='.png'] {
-  height: 65px;
+  height: 64px;
   margin: -10px;
 }
 .art {
@@ -958,7 +963,7 @@ footer small {
   .closing > div {
     max-width: 100%;
   }
-  .closing img {
+  .closing > img {
     position: static;
     width: min(60%, 270px);
     margin-bottom: -16%;
@@ -982,6 +987,9 @@ footer small {
   }
 }
 @media (max-width: 540px) {
+  .closing {
+    padding-inline: 14px;
+  }
   .intro h1 {
     font-size: 10.55vw;
   }

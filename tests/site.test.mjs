@@ -101,6 +101,15 @@ for (const width of [360, 600, 768, 1440]) {
     }
 
     await visit('/');
+    for (const link of await page.locator('.badges a').all()) {
+      const target = await link.boundingBox();
+      assert.ok(target.height >= 44, 'Store links need a full-height tap area');
+      const distortion = await link.locator('img').evaluate((img) => {
+        const { width, height } = img.getBoundingClientRect();
+        return Math.abs(width - height * img.naturalWidth / img.naturalHeight);
+      });
+      assert.ok(distortion < 1, 'Store badges must retain their original proportions');
+    }
     if (width <= 760) {
       await menu.click();
       assert.ok(await page.locator('#links').isVisible());
